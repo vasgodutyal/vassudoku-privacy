@@ -10,6 +10,9 @@ Game progress, statistics and settings are stored on your device. We do not rece
 ## Leaderboard (optional)
 If you sign in with Apple or Google, or continue as a guest (an anonymous account), to join the leaderboard, we use Google Firebase to store: an account identifier and, for Apple or Google sign-in, the e-mail address they provide (kept by Firebase Authentication), the nickname, country and avatar you choose, and for each daily puzzle your time, mistakes, hints and score, plus your streak. Your nickname, country, avatar and scores are visible to other signed-in players. Your name and e-mail are never shown to them. You can delete your account and all of this data in the app (Profile > Help and data > Data > Delete my account).
 
+## Delete your account
+In VasSudoku, open Profile > Help and data > Data > Delete my account. Your account identifier, e-mail address, nickname, country, avatar, scores and streak are deleted immediately; none of them are retained. If you no longer have the app, e-mail alicandastan36@gmail.com from the address you signed in with (guests: tell us your nickname) and we will delete them within 30 days. Data stored only on your device is removed when you uninstall the app.
+
 ## Cloud backup
 If you are signed in to Game Center (iCloud) or Google Play Games, your progress may be saved to your own account so it can be restored. This data is handled by Apple or Google under their policies; we do not receive it.
 
